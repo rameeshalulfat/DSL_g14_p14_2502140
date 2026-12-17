@@ -1,0 +1,1006 @@
+Backtracking vs Algorithm X (DLX) on 1000 Sudoku puzzles (search for up to 2 solutions)
+No.  ID          Clues  BT_steps     DLX_steps  Solutions  Result
+   1  S0001          31        2611          81          1  UNIQUE (1 solution)
+   2  S0002          27        7944          96          1  UNIQUE (1 solution)
+   3  S0003          34       11728          81          1  UNIQUE (1 solution)
+   4  S0004          30        2265          81          1  UNIQUE (1 solution)
+   5  S0005          34         524          81          1  UNIQUE (1 solution)
+   6  S0006          35         827          81          1  UNIQUE (1 solution)
+   7  S0007          24        1498         101          2  MULTIPLE solutions
+   8  S0008          23         831          94          2  MULTIPLE solutions
+   9  S0009          32         234          24          0  NO solution
+  10  S0010          34        2400          81          1  UNIQUE (1 solution)
+  11  S0011          31         847          81          1  UNIQUE (1 solution)
+  12  S0012          34        1583          81          1  UNIQUE (1 solution)
+  13  S0013          36        1121          81          1  UNIQUE (1 solution)
+  14  S0014          29        1768          81          1  UNIQUE (1 solution)
+  15  S0015          29        3759          81          1  UNIQUE (1 solution)
+  16  S0016          29        1002          81          1  UNIQUE (1 solution)
+  17  S0017          23        7615          94          2  MULTIPLE solutions
+  18  S0018          26       42594          90          2  MULTIPLE solutions
+  19  S0019          37          55          48          0  NO solution
+  20  S0020          26      175397          81          1  UNIQUE (1 solution)
+  21  S0021          34        1855          81          1  UNIQUE (1 solution)
+  22  S0022          26      111903          81          1  UNIQUE (1 solution)
+  23  S0023          29        1407          81          1  UNIQUE (1 solution)
+  24  S0024          34          87          81          1  UNIQUE (1 solution)
+  25  S0025          27        9941          84          1  UNIQUE (1 solution)
+  26  S0026          34        2338          81          1  UNIQUE (1 solution)
+  27  S0027          24        4091          89          2  MULTIPLE solutions
+  28  S0028          26       19549          87          2  MULTIPLE solutions
+  29  S0029          37           9          42          0  NO solution
+  30  S0030          34         256          81          1  UNIQUE (1 solution)
+  31  S0031          29        2959          81          1  UNIQUE (1 solution)
+  32  S0032          28        1224          81          1  UNIQUE (1 solution)
+  33  S0033          36         549          81          1  UNIQUE (1 solution)
+  34  S0034          28       73471          81          1  UNIQUE (1 solution)
+  35  S0035          33         705          81          1  UNIQUE (1 solution)
+  36  S0036          31        2414          81          1  UNIQUE (1 solution)
+  37  S0037          26        6518          90          2  MULTIPLE solutions
+  38  S0038          23      554595          94          2  MULTIPLE solutions
+  39  S0039          37         189          33          0  NO solution
+  40  S0040          34        4169          81          1  UNIQUE (1 solution)
+  41  S0041          34        3988          81          1  UNIQUE (1 solution)
+  42  S0042          36         915          81          1  UNIQUE (1 solution)
+  43  S0043          27        4937          81          1  UNIQUE (1 solution)
+  44  S0044          35         236          81          1  UNIQUE (1 solution)
+  45  S0045          30        7911          81          1  UNIQUE (1 solution)
+  46  S0046          30        7808          81          1  UNIQUE (1 solution)
+  47  S0047          22         118          92          2  MULTIPLE solutions
+  48  S0048          23        1621          97          2  MULTIPLE solutions
+  49  S0049          31        5285          50          0  NO solution
+  50  S0050          35           0           0          0  NO solution
+  51  S0051          35        1681          81          1  UNIQUE (1 solution)
+  52  S0052          28        2348          81          1  UNIQUE (1 solution)
+  53  S0053          30       33142          91          1  UNIQUE (1 solution)
+  54  S0054          30        5809          81          1  UNIQUE (1 solution)
+  55  S0055          30         617          81          1  UNIQUE (1 solution)
+  56  S0056          36         702          81          1  UNIQUE (1 solution)
+  57  S0057          22        6635         106          2  MULTIPLE solutions
+  58  S0058          26         858          87          2  MULTIPLE solutions
+  59  S0059          32         985          47          0  NO solution
+  60  S0060          34        1412          81          1  UNIQUE (1 solution)
+  61  S0061          26       62736          91          1  UNIQUE (1 solution)
+  62  S0062          34         637          81          1  UNIQUE (1 solution)
+  63  S0063          27        1463          81          1  UNIQUE (1 solution)
+  64  S0064          27        5949          88          1  UNIQUE (1 solution)
+  65  S0065          35         105          81          1  UNIQUE (1 solution)
+  66  S0066          28        4584          81          1  UNIQUE (1 solution)
+  67  S0067          27        7335          87          2  MULTIPLE solutions
+  68  S0068          23       27193          85          2  MULTIPLE solutions
+  69  S0069          37         160          25          0  NO solution
+  70  S0070          29        5695          81          1  UNIQUE (1 solution)
+  71  S0071          27       12498          81          1  UNIQUE (1 solution)
+  72  S0072          33         375          81          1  UNIQUE (1 solution)
+  73  S0073          32         627          81          1  UNIQUE (1 solution)
+  74  S0074          29       12670          81          1  UNIQUE (1 solution)
+  75  S0075          26       77597          81          1  UNIQUE (1 solution)
+  76  S0076          33        1826          81          1  UNIQUE (1 solution)
+  77  S0077          25         263          87          2  MULTIPLE solutions
+  78  S0078          27         555          85          2  MULTIPLE solutions
+  79  S0079          31         662          25          0  NO solution
+  80  S0080          30        2234          81          1  UNIQUE (1 solution)
+  81  S0081          34         326          81          1  UNIQUE (1 solution)
+  82  S0082          35         349          81          1  UNIQUE (1 solution)
+  83  S0083          36         369          81          1  UNIQUE (1 solution)
+  84  S0084          36         345          81          1  UNIQUE (1 solution)
+  85  S0085          29       24430          81          1  UNIQUE (1 solution)
+  86  S0086          27       27874          99          1  UNIQUE (1 solution)
+  87  S0087          24        7504          85          2  MULTIPLE solutions
+  88  S0088          25        5709          85          2  MULTIPLE solutions
+  89  S0089          36         194          29          0  NO solution
+  90  S0090          32        9483         104          1  UNIQUE (1 solution)
+  91  S0091          36         276          81          1  UNIQUE (1 solution)
+  92  S0092          35         729          81          1  UNIQUE (1 solution)
+  93  S0093          33        6028          81          1  UNIQUE (1 solution)
+  94  S0094          36         406          81          1  UNIQUE (1 solution)
+  95  S0095          34        1401          81          1  UNIQUE (1 solution)
+  96  S0096          31        6623          81          1  UNIQUE (1 solution)
+  97  S0097          22       32843          89          2  MULTIPLE solutions
+  98  S0098          24         592          87          2  MULTIPLE solutions
+  99  S0099          37         158          19          0  NO solution
+ 100  S0100          32           0           0          0  NO solution
+ 101  S0101          26       17067          93          1  UNIQUE (1 solution)
+ 102  S0102          29        9292          81          1  UNIQUE (1 solution)
+ 103  S0103          27       10772          90          1  UNIQUE (1 solution)
+ 104  S0104          35          68          81          1  UNIQUE (1 solution)
+ 105  S0105          27        8656          81          1  UNIQUE (1 solution)
+ 106  S0106          31      233745          81          1  UNIQUE (1 solution)
+ 107  S0107          24         501          85          2  MULTIPLE solutions
+ 108  S0108          22        5617          87          2  MULTIPLE solutions
+ 109  S0109          31        1752          35          0  NO solution
+ 110  S0110          26       70592          81          1  UNIQUE (1 solution)
+ 111  S0111          30       14032         107          1  UNIQUE (1 solution)
+ 112  S0112          28        1647          81          1  UNIQUE (1 solution)
+ 113  S0113          32         675          81          1  UNIQUE (1 solution)
+ 114  S0114          33        2731         114          1  UNIQUE (1 solution)
+ 115  S0115          35         550          81          1  UNIQUE (1 solution)
+ 116  S0116          34         733          81          1  UNIQUE (1 solution)
+ 117  S0117          26       14341          87          2  MULTIPLE solutions
+ 118  S0118          27         777          93          2  MULTIPLE solutions
+ 119  S0119          37         944          18          0  NO solution
+ 120  S0120          33        1096          81          1  UNIQUE (1 solution)
+ 121  S0121          34         415          81          1  UNIQUE (1 solution)
+ 122  S0122          26        6459          81          1  UNIQUE (1 solution)
+ 123  S0123          32        1797          81          1  UNIQUE (1 solution)
+ 124  S0124          30       29625          94          1  UNIQUE (1 solution)
+ 125  S0125          27       63285          96          1  UNIQUE (1 solution)
+ 126  S0126          26       45074          98          1  UNIQUE (1 solution)
+ 127  S0127          23     2099251          85          2  MULTIPLE solutions
+ 128  S0128          24         361          85          2  MULTIPLE solutions
+ 129  S0129          35         412          63          0  NO solution
+ 130  S0130          35         351          81          1  UNIQUE (1 solution)
+ 131  S0131          31         792          81          1  UNIQUE (1 solution)
+ 132  S0132          35         380          81          1  UNIQUE (1 solution)
+ 133  S0133          30        7315          81          1  UNIQUE (1 solution)
+ 134  S0134          31        1611          81          1  UNIQUE (1 solution)
+ 135  S0135          30        1185          88          1  UNIQUE (1 solution)
+ 136  S0136          27        8579          81          1  UNIQUE (1 solution)
+ 137  S0137          22         225         101          2  MULTIPLE solutions
+ 138  S0138          23         200          90          2  MULTIPLE solutions
+ 139  S0139          34         272          30          0  NO solution
+ 140  S0140          32        5724          81          1  UNIQUE (1 solution)
+ 141  S0141          26        7478          81          1  UNIQUE (1 solution)
+ 142  S0142          33       15823          81          1  UNIQUE (1 solution)
+ 143  S0143          26        9256          81          1  UNIQUE (1 solution)
+ 144  S0144          30        3827          81          1  UNIQUE (1 solution)
+ 145  S0145          31         730          81          1  UNIQUE (1 solution)
+ 146  S0146          36         434          81          1  UNIQUE (1 solution)
+ 147  S0147          24       97129          88          2  MULTIPLE solutions
+ 148  S0148          26         703          87          2  MULTIPLE solutions
+ 149  S0149          34         516          61          0  NO solution
+ 150  S0150          32           0           0          0  NO solution
+ 151  S0151          32         368          81          1  UNIQUE (1 solution)
+ 152  S0152          31        5174          81          1  UNIQUE (1 solution)
+ 153  S0153          34        1083          81          1  UNIQUE (1 solution)
+ 154  S0154          30        1718          81          1  UNIQUE (1 solution)
+ 155  S0155          35         686          81          1  UNIQUE (1 solution)
+ 156  S0156          29        2165          81          1  UNIQUE (1 solution)
+ 157  S0157          27        1530          85          2  MULTIPLE solutions
+ 158  S0158          26       15623          91          2  MULTIPLE solutions
+ 159  S0159          31        1835          49          0  NO solution
+ 160  S0160          35         441          81          1  UNIQUE (1 solution)
+ 161  S0161          28        4082          81          1  UNIQUE (1 solution)
+ 162  S0162          28       27708         271          1  UNIQUE (1 solution)
+ 163  S0163          28       19243          81          1  UNIQUE (1 solution)
+ 164  S0164          32         156          81          1  UNIQUE (1 solution)
+ 165  S0165          30        6002          81          1  UNIQUE (1 solution)
+ 166  S0166          27      314192          81          1  UNIQUE (1 solution)
+ 167  S0167          25         256         137          2  MULTIPLE solutions
+ 168  S0168          25        1466          85          2  MULTIPLE solutions
+ 169  S0169          34         471          34          0  NO solution
+ 170  S0170          34         226          81          1  UNIQUE (1 solution)
+ 171  S0171          35         370          81          1  UNIQUE (1 solution)
+ 172  S0172          36        1619          81          1  UNIQUE (1 solution)
+ 173  S0173          28        3094          81          1  UNIQUE (1 solution)
+ 174  S0174          29       24092          81          1  UNIQUE (1 solution)
+ 175  S0175          35        1233          81          1  UNIQUE (1 solution)
+ 176  S0176          29       17920          81          1  UNIQUE (1 solution)
+ 177  S0177          26        1823          98          2  MULTIPLE solutions
+ 178  S0178          27        2393          93          2  MULTIPLE solutions
+ 179  S0179          33        3873          34          0  NO solution
+ 180  S0180          28       10995          81          1  UNIQUE (1 solution)
+ 181  S0181          31       11196          81          1  UNIQUE (1 solution)
+ 182  S0182          27        3735          81          1  UNIQUE (1 solution)
+ 183  S0183          28      147914          81          1  UNIQUE (1 solution)
+ 184  S0184          31        1562          81          1  UNIQUE (1 solution)
+ 185  S0185          33        6689          81          1  UNIQUE (1 solution)
+ 186  S0186          31         540          81          1  UNIQUE (1 solution)
+ 187  S0187          27        3541          93          2  MULTIPLE solutions
+ 188  S0188          24       93909          85          2  MULTIPLE solutions
+ 189  S0189          32        2396          56          0  NO solution
+ 190  S0190          27        3626          81          1  UNIQUE (1 solution)
+ 191  S0191          34         267          81          1  UNIQUE (1 solution)
+ 192  S0192          30        1121          81          1  UNIQUE (1 solution)
+ 193  S0193          26      195506          81          1  UNIQUE (1 solution)
+ 194  S0194          35         127          81          1  UNIQUE (1 solution)
+ 195  S0195          36         390          81          1  UNIQUE (1 solution)
+ 196  S0196          27       58762         158          1  UNIQUE (1 solution)
+ 197  S0197          22     9611917          87          2  MULTIPLE solutions
+ 198  S0198          27       12947          93          2  MULTIPLE solutions
+ 199  S0199          37         414          37          0  NO solution
+ 200  S0200          35           0           0          0  NO solution
+ 201  S0201          32         275          81          1  UNIQUE (1 solution)
+ 202  S0202          35         554          81          1  UNIQUE (1 solution)
+ 203  S0203          35         281          81          1  UNIQUE (1 solution)
+ 204  S0204          35         721          81          1  UNIQUE (1 solution)
+ 205  S0205          30        2093         110          1  UNIQUE (1 solution)
+ 206  S0206          36         632          81          1  UNIQUE (1 solution)
+ 207  S0207          26         408         108          2  MULTIPLE solutions
+ 208  S0208          24         435          90          2  MULTIPLE solutions
+ 209  S0209          34         429          43          0  NO solution
+ 210  S0210          35         865          81          1  UNIQUE (1 solution)
+ 211  S0211          36        1121          81          1  UNIQUE (1 solution)
+ 212  S0212          28       25891         195          1  UNIQUE (1 solution)
+ 213  S0213          33         550          81          1  UNIQUE (1 solution)
+ 214  S0214          36         555          81          1  UNIQUE (1 solution)
+ 215  S0215          32       14990          91          1  UNIQUE (1 solution)
+ 216  S0216          31        2976          81          1  UNIQUE (1 solution)
+ 217  S0217          26       16149          91          2  MULTIPLE solutions
+ 218  S0218          22         447         106          2  MULTIPLE solutions
+ 219  S0219          33        1540          51          0  NO solution
+ 220  S0220          27       10807          81          1  UNIQUE (1 solution)
+ 221  S0221          32        2263          81          1  UNIQUE (1 solution)
+ 222  S0222          31        1650          81          1  UNIQUE (1 solution)
+ 223  S0223          27       22851          94          1  UNIQUE (1 solution)
+ 224  S0224          31        4927         100          1  UNIQUE (1 solution)
+ 225  S0225          28       65639          81          1  UNIQUE (1 solution)
+ 226  S0226          33        4726          93          1  UNIQUE (1 solution)
+ 227  S0227          26       12365          90          2  MULTIPLE solutions
+ 228  S0228          23      212272          85          2  MULTIPLE solutions
+ 229  S0229          32         649          42          0  NO solution
+ 230  S0230          27       29473         121          1  UNIQUE (1 solution)
+ 231  S0231          31        1919          81          1  UNIQUE (1 solution)
+ 232  S0232          33         613          81          1  UNIQUE (1 solution)
+ 233  S0233          36         167          81          1  UNIQUE (1 solution)
+ 234  S0234          34         865          81          1  UNIQUE (1 solution)
+ 235  S0235          26       30666         122          1  UNIQUE (1 solution)
+ 236  S0236          32        3191          89          1  UNIQUE (1 solution)
+ 237  S0237          25        1407          85          2  MULTIPLE solutions
+ 238  S0238          26         212         100          2  MULTIPLE solutions
+ 239  S0239          37         189          61          0  NO solution
+ 240  S0240          31        2941          81          1  UNIQUE (1 solution)
+ 241  S0241          31       31395          81          1  UNIQUE (1 solution)
+ 242  S0242          29        2245         105          1  UNIQUE (1 solution)
+ 243  S0243          35         172          81          1  UNIQUE (1 solution)
+ 244  S0244          33        1481          81          1  UNIQUE (1 solution)
+ 245  S0245          34         537          81          1  UNIQUE (1 solution)
+ 246  S0246          26       15116          81          1  UNIQUE (1 solution)
+ 247  S0247          25        2793          90          2  MULTIPLE solutions
+ 248  S0248          24      103859          87          2  MULTIPLE solutions
+ 249  S0249          35         114          53          0  NO solution
+ 250  S0250          36           0           0          0  NO solution
+ 251  S0251          36       10886          81          1  UNIQUE (1 solution)
+ 252  S0252          33        1153          81          1  UNIQUE (1 solution)
+ 253  S0253          36        2590          81          1  UNIQUE (1 solution)
+ 254  S0254          26        8426          81          1  UNIQUE (1 solution)
+ 255  S0255          29       62565          81          1  UNIQUE (1 solution)
+ 256  S0256          34         445          81          1  UNIQUE (1 solution)
+ 257  S0257          26        1889          87          2  MULTIPLE solutions
+ 258  S0258          23       13385          93          2  MULTIPLE solutions
+ 259  S0259          36         140           9          0  NO solution
+ 260  S0260          27       33277          81          1  UNIQUE (1 solution)
+ 261  S0261          29       83063         127          1  UNIQUE (1 solution)
+ 262  S0262          32        1485          81          1  UNIQUE (1 solution)
+ 263  S0263          31        8925          81          1  UNIQUE (1 solution)
+ 264  S0264          27        9384          94          1  UNIQUE (1 solution)
+ 265  S0265          32         232          81          1  UNIQUE (1 solution)
+ 266  S0266          30        4482          81          1  UNIQUE (1 solution)
+ 267  S0267          24         166          85          2  MULTIPLE solutions
+ 268  S0268          23       31372          85          2  MULTIPLE solutions
+ 269  S0269          37          11          35          0  NO solution
+ 270  S0270          30       55010          81          1  UNIQUE (1 solution)
+ 271  S0271          26       25378          98          1  UNIQUE (1 solution)
+ 272  S0272          29        1554          81          1  UNIQUE (1 solution)
+ 273  S0273          34         634          81          1  UNIQUE (1 solution)
+ 274  S0274          32         629          81          1  UNIQUE (1 solution)
+ 275  S0275          35         665          81          1  UNIQUE (1 solution)
+ 276  S0276          30       14271          81          1  UNIQUE (1 solution)
+ 277  S0277          25        1189          85          2  MULTIPLE solutions
+ 278  S0278          22         497          96          2  MULTIPLE solutions
+ 279  S0279          32        1222          50          0  NO solution
+ 280  S0280          33        2678          81          1  UNIQUE (1 solution)
+ 281  S0281          36         486          81          1  UNIQUE (1 solution)
+ 282  S0282          31        2403          81          1  UNIQUE (1 solution)
+ 283  S0283          30       73233          81          1  UNIQUE (1 solution)
+ 284  S0284          28        6509          81          1  UNIQUE (1 solution)
+ 285  S0285          33         143          81          1  UNIQUE (1 solution)
+ 286  S0286          29        4934          81          1  UNIQUE (1 solution)
+ 287  S0287          26        7003          88          2  MULTIPLE solutions
+ 288  S0288          23         276          91          2  MULTIPLE solutions
+ 289  S0289          31         233          24          0  NO solution
+ 290  S0290          33        4209          81          1  UNIQUE (1 solution)
+ 291  S0291          33        2829          81          1  UNIQUE (1 solution)
+ 292  S0292          30         647          81          1  UNIQUE (1 solution)
+ 293  S0293          27        9921          81          1  UNIQUE (1 solution)
+ 294  S0294          31         646          81          1  UNIQUE (1 solution)
+ 295  S0295          30        1225          81          1  UNIQUE (1 solution)
+ 296  S0296          30        7391          81          1  UNIQUE (1 solution)
+ 297  S0297          24         742          85          2  MULTIPLE solutions
+ 298  S0298          26      391531          85          2  MULTIPLE solutions
+ 299  S0299          31        1572          63          0  NO solution
+ 300  S0300          36           0           0          0  NO solution
+ 301  S0301          32         265          81          1  UNIQUE (1 solution)
+ 302  S0302          30        3280          81          1  UNIQUE (1 solution)
+ 303  S0303          34        2482          81          1  UNIQUE (1 solution)
+ 304  S0304          28       38777          81          1  UNIQUE (1 solution)
+ 305  S0305          29        1954          93          1  UNIQUE (1 solution)
+ 306  S0306          34        1217          81          1  UNIQUE (1 solution)
+ 307  S0307          27         129          86          2  MULTIPLE solutions
+ 308  S0308          26       29483          87          2  MULTIPLE solutions
+ 309  S0309          34         462          32          0  NO solution
+ 310  S0310          28       18449          81          1  UNIQUE (1 solution)
+ 311  S0311          29        9434          81          1  UNIQUE (1 solution)
+ 312  S0312          32         268          81          1  UNIQUE (1 solution)
+ 313  S0313          32        1304          81          1  UNIQUE (1 solution)
+ 314  S0314          33         528          81          1  UNIQUE (1 solution)
+ 315  S0315          31       10295          81          1  UNIQUE (1 solution)
+ 316  S0316          32        2302          81          1  UNIQUE (1 solution)
+ 317  S0317          27         321          89          2  MULTIPLE solutions
+ 318  S0318          26       44152          93          2  MULTIPLE solutions
+ 319  S0319          32        2443          33          0  NO solution
+ 320  S0320          34        4139          81          1  UNIQUE (1 solution)
+ 321  S0321          26       37083          98          1  UNIQUE (1 solution)
+ 322  S0322          26       27046         120          1  UNIQUE (1 solution)
+ 323  S0323          36         632          81          1  UNIQUE (1 solution)
+ 324  S0324          28        3854          81          1  UNIQUE (1 solution)
+ 325  S0325          36         502          81          1  UNIQUE (1 solution)
+ 326  S0326          34         641          81          1  UNIQUE (1 solution)
+ 327  S0327          26        3883          87          2  MULTIPLE solutions
+ 328  S0328          22         900          85          2  MULTIPLE solutions
+ 329  S0329          34         349          26          0  NO solution
+ 330  S0330          26       75369         112          1  UNIQUE (1 solution)
+ 331  S0331          35         248          81          1  UNIQUE (1 solution)
+ 332  S0332          35        1304          81          1  UNIQUE (1 solution)
+ 333  S0333          29        1800          81          1  UNIQUE (1 solution)
+ 334  S0334          29        7260          81          1  UNIQUE (1 solution)
+ 335  S0335          36         419          81          1  UNIQUE (1 solution)
+ 336  S0336          34        9800          81          1  UNIQUE (1 solution)
+ 337  S0337          25       63680          87          2  MULTIPLE solutions
+ 338  S0338          22        1393         107          2  MULTIPLE solutions
+ 339  S0339          35           1          10          0  NO solution
+ 340  S0340          27       38411          81          1  UNIQUE (1 solution)
+ 341  S0341          32        1325          81          1  UNIQUE (1 solution)
+ 342  S0342          32         416          81          1  UNIQUE (1 solution)
+ 343  S0343          34         403          81          1  UNIQUE (1 solution)
+ 344  S0344          33         260          81          1  UNIQUE (1 solution)
+ 345  S0345          31       14641          90          1  UNIQUE (1 solution)
+ 346  S0346          33         861          88          1  UNIQUE (1 solution)
+ 347  S0347          23       11404          91          2  MULTIPLE solutions
+ 348  S0348          24        2258          87          2  MULTIPLE solutions
+ 349  S0349          34          18          30          0  NO solution
+ 350  S0350          36           0           0          0  NO solution
+ 351  S0351          27       22470          81          1  UNIQUE (1 solution)
+ 352  S0352          27       24208          81          1  UNIQUE (1 solution)
+ 353  S0353          33       14790          81          1  UNIQUE (1 solution)
+ 354  S0354          34         261          81          1  UNIQUE (1 solution)
+ 355  S0355          29       13379          81          1  UNIQUE (1 solution)
+ 356  S0356          36        2819          81          1  UNIQUE (1 solution)
+ 357  S0357          24        2244          87          2  MULTIPLE solutions
+ 358  S0358          22         809         113          2  MULTIPLE solutions
+ 359  S0359          35         176          31          0  NO solution
+ 360  S0360          35         276          81          1  UNIQUE (1 solution)
+ 361  S0361          30        1048          81          1  UNIQUE (1 solution)
+ 362  S0362          33        1684          81          1  UNIQUE (1 solution)
+ 363  S0363          28        3367          81          1  UNIQUE (1 solution)
+ 364  S0364          35        1335          81          1  UNIQUE (1 solution)
+ 365  S0365          28        3305          81          1  UNIQUE (1 solution)
+ 366  S0366          31        7423          81          1  UNIQUE (1 solution)
+ 367  S0367          23      143683          91          2  MULTIPLE solutions
+ 368  S0368          23         478          87          2  MULTIPLE solutions
+ 369  S0369          36         742          34          0  NO solution
+ 370  S0370          32        4888          81          1  UNIQUE (1 solution)
+ 371  S0371          34        1956          81          1  UNIQUE (1 solution)
+ 372  S0372          32         238          81          1  UNIQUE (1 solution)
+ 373  S0373          35         147          81          1  UNIQUE (1 solution)
+ 374  S0374          30        2298          81          1  UNIQUE (1 solution)
+ 375  S0375          34        1163          81          1  UNIQUE (1 solution)
+ 376  S0376          35         693          81          1  UNIQUE (1 solution)
+ 377  S0377          26        3634          95          2  MULTIPLE solutions
+ 378  S0378          27        3966          87          2  MULTIPLE solutions
+ 379  S0379          34        1984          31          0  NO solution
+ 380  S0380          35         318          81          1  UNIQUE (1 solution)
+ 381  S0381          31        8513          81          1  UNIQUE (1 solution)
+ 382  S0382          34         790          81          1  UNIQUE (1 solution)
+ 383  S0383          33         748          81          1  UNIQUE (1 solution)
+ 384  S0384          30       16829          81          1  UNIQUE (1 solution)
+ 385  S0385          28       19633          81          1  UNIQUE (1 solution)
+ 386  S0386          29       39573          85          1  UNIQUE (1 solution)
+ 387  S0387          23     1647294          95          2  MULTIPLE solutions
+ 388  S0388          26       20866          87          2  MULTIPLE solutions
+ 389  S0389          35         353          44          0  NO solution
+ 390  S0390          28       32000          81          1  UNIQUE (1 solution)
+ 391  S0391          32         872          81          1  UNIQUE (1 solution)
+ 392  S0392          27        8259          81          1  UNIQUE (1 solution)
+ 393  S0393          27        2933          95          1  UNIQUE (1 solution)
+ 394  S0394          32       14852          81          1  UNIQUE (1 solution)
+ 395  S0395          36         878          81          1  UNIQUE (1 solution)
+ 396  S0396          31        1454          81          1  UNIQUE (1 solution)
+ 397  S0397          23         185          91          2  MULTIPLE solutions
+ 398  S0398          23      117714          85          2  MULTIPLE solutions
+ 399  S0399          37          72          36          0  NO solution
+ 400  S0400          35           0           0          0  NO solution
+ 401  S0401          29       14805          81          1  UNIQUE (1 solution)
+ 402  S0402          27       20070          92          1  UNIQUE (1 solution)
+ 403  S0403          33         344          81          1  UNIQUE (1 solution)
+ 404  S0404          34         408          81          1  UNIQUE (1 solution)
+ 405  S0405          27       12525          81          1  UNIQUE (1 solution)
+ 406  S0406          28       17637          94          1  UNIQUE (1 solution)
+ 407  S0407          26        5301          85          2  MULTIPLE solutions
+ 408  S0408          25        3996          87          2  MULTIPLE solutions
+ 409  S0409          32        1961          58          0  NO solution
+ 410  S0410          26       10630          81          1  UNIQUE (1 solution)
+ 411  S0411          35         939          81          1  UNIQUE (1 solution)
+ 412  S0412          31        3146          81          1  UNIQUE (1 solution)
+ 413  S0413          32        9934          81          1  UNIQUE (1 solution)
+ 414  S0414          36         783          81          1  UNIQUE (1 solution)
+ 415  S0415          26       94476         425          1  UNIQUE (1 solution)
+ 416  S0416          29       17494         159          1  UNIQUE (1 solution)
+ 417  S0417          25         451          87          2  MULTIPLE solutions
+ 418  S0418          22        1564         105          2  MULTIPLE solutions
+ 419  S0419          33        1472          29          0  NO solution
+ 420  S0420          28        4823          81          1  UNIQUE (1 solution)
+ 421  S0421          35        1632          81          1  UNIQUE (1 solution)
+ 422  S0422          30        2233          81          1  UNIQUE (1 solution)
+ 423  S0423          30        7119          81          1  UNIQUE (1 solution)
+ 424  S0424          35         174          81          1  UNIQUE (1 solution)
+ 425  S0425          29        1714          81          1  UNIQUE (1 solution)
+ 426  S0426          31        7378          81          1  UNIQUE (1 solution)
+ 427  S0427          22        1676          87          2  MULTIPLE solutions
+ 428  S0428          24         347          87          2  MULTIPLE solutions
+ 429  S0429          31        1112          17          0  NO solution
+ 430  S0430          35        1711          81          1  UNIQUE (1 solution)
+ 431  S0431          30       24328          81          1  UNIQUE (1 solution)
+ 432  S0432          29        6849          98          1  UNIQUE (1 solution)
+ 433  S0433          29       44855          81          1  UNIQUE (1 solution)
+ 434  S0434          29       29967          81          1  UNIQUE (1 solution)
+ 435  S0435          36         767          81          1  UNIQUE (1 solution)
+ 436  S0436          26       27886          81          1  UNIQUE (1 solution)
+ 437  S0437          24         732          92          2  MULTIPLE solutions
+ 438  S0438          23        3272          89          2  MULTIPLE solutions
+ 439  S0439          34        6407          31          0  NO solution
+ 440  S0440          28       60865          81          1  UNIQUE (1 solution)
+ 441  S0441          28        7110          98          1  UNIQUE (1 solution)
+ 442  S0442          27       24944         161          1  UNIQUE (1 solution)
+ 443  S0443          34        1888          81          1  UNIQUE (1 solution)
+ 444  S0444          29         665          81          1  UNIQUE (1 solution)
+ 445  S0445          28       14440          81          1  UNIQUE (1 solution)
+ 446  S0446          32        4017          92          1  UNIQUE (1 solution)
+ 447  S0447          25         289          87          2  MULTIPLE solutions
+ 448  S0448          22         941          87          2  MULTIPLE solutions
+ 449  S0449          34        3818          21          0  NO solution
+ 450  S0450          33           0           0          0  NO solution
+ 451  S0451          26       43291          81          1  UNIQUE (1 solution)
+ 452  S0452          27        2310          81          1  UNIQUE (1 solution)
+ 453  S0453          29        4406          81          1  UNIQUE (1 solution)
+ 454  S0454          28       70164          81          1  UNIQUE (1 solution)
+ 455  S0455          26       24341         105          1  UNIQUE (1 solution)
+ 456  S0456          31         914          81          1  UNIQUE (1 solution)
+ 457  S0457          27         864          85          2  MULTIPLE solutions
+ 458  S0458          23      150279          85          2  MULTIPLE solutions
+ 459  S0459          36         328          35          0  NO solution
+ 460  S0460          31        3661          81          1  UNIQUE (1 solution)
+ 461  S0461          26       37618          81          1  UNIQUE (1 solution)
+ 462  S0462          28        6200          81          1  UNIQUE (1 solution)
+ 463  S0463          29        3441          81          1  UNIQUE (1 solution)
+ 464  S0464          28       41292          81          1  UNIQUE (1 solution)
+ 465  S0465          28       19438         100          1  UNIQUE (1 solution)
+ 466  S0466          32        2731          81          1  UNIQUE (1 solution)
+ 467  S0467          27       32559          87          2  MULTIPLE solutions
+ 468  S0468          23        4709          90          2  MULTIPLE solutions
+ 469  S0469          36          28           5          0  NO solution
+ 470  S0470          32        9164          81          1  UNIQUE (1 solution)
+ 471  S0471          30        1210          81          1  UNIQUE (1 solution)
+ 472  S0472          31         786          81          1  UNIQUE (1 solution)
+ 473  S0473          27       55884         209          1  UNIQUE (1 solution)
+ 474  S0474          29        2070         126          1  UNIQUE (1 solution)
+ 475  S0475          32        2023          81          1  UNIQUE (1 solution)
+ 476  S0476          36        2170          81          1  UNIQUE (1 solution)
+ 477  S0477          27        1697          87          2  MULTIPLE solutions
+ 478  S0478          25        1407         120          2  MULTIPLE solutions
+ 479  S0479          32          39          16          0  NO solution
+ 480  S0480          27       76941          81          1  UNIQUE (1 solution)
+ 481  S0481          32        1330          81          1  UNIQUE (1 solution)
+ 482  S0482          32        4190          81          1  UNIQUE (1 solution)
+ 483  S0483          29       12591          81          1  UNIQUE (1 solution)
+ 484  S0484          33         903          81          1  UNIQUE (1 solution)
+ 485  S0485          31        5231          81          1  UNIQUE (1 solution)
+ 486  S0486          26       29790          93          1  UNIQUE (1 solution)
+ 487  S0487          23         245          92          2  MULTIPLE solutions
+ 488  S0488          24        3159          88          2  MULTIPLE solutions
+ 489  S0489          32        1995          51          0  NO solution
+ 490  S0490          33        1551          81          1  UNIQUE (1 solution)
+ 491  S0491          28       30211          81          1  UNIQUE (1 solution)
+ 492  S0492          27       72681          81          1  UNIQUE (1 solution)
+ 493  S0493          30       11958          81          1  UNIQUE (1 solution)
+ 494  S0494          35        3992          81          1  UNIQUE (1 solution)
+ 495  S0495          27       54122          81          1  UNIQUE (1 solution)
+ 496  S0496          36        1051          81          1  UNIQUE (1 solution)
+ 497  S0497          22         373          88          2  MULTIPLE solutions
+ 498  S0498          25        1624         117          2  MULTIPLE solutions
+ 499  S0499          37          76           7          0  NO solution
+ 500  S0500          35           0           0          0  NO solution
+ 501  S0501          26      893358          81          1  UNIQUE (1 solution)
+ 502  S0502          29      182568          81          1  UNIQUE (1 solution)
+ 503  S0503          34         591          81          1  UNIQUE (1 solution)
+ 504  S0504          28        3330          81          1  UNIQUE (1 solution)
+ 505  S0505          32        1414          81          1  UNIQUE (1 solution)
+ 506  S0506          35        3578          81          1  UNIQUE (1 solution)
+ 507  S0507          23         875          90          2  MULTIPLE solutions
+ 508  S0508          22       39871          85          2  MULTIPLE solutions
+ 509  S0509          35         249          50          0  NO solution
+ 510  S0510          29         711          81          1  UNIQUE (1 solution)
+ 511  S0511          28       67407          81          1  UNIQUE (1 solution)
+ 512  S0512          27      106111          87          1  UNIQUE (1 solution)
+ 513  S0513          30       29650          81          1  UNIQUE (1 solution)
+ 514  S0514          27       19586          81          1  UNIQUE (1 solution)
+ 515  S0515          32        1590          81          1  UNIQUE (1 solution)
+ 516  S0516          30         928          81          1  UNIQUE (1 solution)
+ 517  S0517          25       23105         114          2  MULTIPLE solutions
+ 518  S0518          26        1775          87          2  MULTIPLE solutions
+ 519  S0519          33        2528          47          0  NO solution
+ 520  S0520          26       43397          81          1  UNIQUE (1 solution)
+ 521  S0521          26       39515          81          1  UNIQUE (1 solution)
+ 522  S0522          34        4977          81          1  UNIQUE (1 solution)
+ 523  S0523          35        2623          81          1  UNIQUE (1 solution)
+ 524  S0524          29       10105          81          1  UNIQUE (1 solution)
+ 525  S0525          28        3672          96          1  UNIQUE (1 solution)
+ 526  S0526          33        2421          81          1  UNIQUE (1 solution)
+ 527  S0527          25         747          88          2  MULTIPLE solutions
+ 528  S0528          25       11515         107          2  MULTIPLE solutions
+ 529  S0529          32         129          27          0  NO solution
+ 530  S0530          30         952          81          1  UNIQUE (1 solution)
+ 531  S0531          27        6622          81          1  UNIQUE (1 solution)
+ 532  S0532          35         213          81          1  UNIQUE (1 solution)
+ 533  S0533          28       13937          81          1  UNIQUE (1 solution)
+ 534  S0534          27        8193          81          1  UNIQUE (1 solution)
+ 535  S0535          27        3285          81          1  UNIQUE (1 solution)
+ 536  S0536          32        5719          81          1  UNIQUE (1 solution)
+ 537  S0537          26         421          87          2  MULTIPLE solutions
+ 538  S0538          25        1247          95          2  MULTIPLE solutions
+ 539  S0539          31         486          25          0  NO solution
+ 540  S0540          31        5879          81          1  UNIQUE (1 solution)
+ 541  S0541          26       92219          92          1  UNIQUE (1 solution)
+ 542  S0542          26       61731          81          1  UNIQUE (1 solution)
+ 543  S0543          31        3705          81          1  UNIQUE (1 solution)
+ 544  S0544          36        1649          81          1  UNIQUE (1 solution)
+ 545  S0545          35         373          81          1  UNIQUE (1 solution)
+ 546  S0546          30         635          81          1  UNIQUE (1 solution)
+ 547  S0547          24       10299          89          2  MULTIPLE solutions
+ 548  S0548          22         583         102          2  MULTIPLE solutions
+ 549  S0549          33        1876          35          0  NO solution
+ 550  S0550          30           0           0          0  NO solution
+ 551  S0551          35         635          81          1  UNIQUE (1 solution)
+ 552  S0552          26       31857         276          1  UNIQUE (1 solution)
+ 553  S0553          33        1146          81          1  UNIQUE (1 solution)
+ 554  S0554          28        7654          81          1  UNIQUE (1 solution)
+ 555  S0555          30       14800          81          1  UNIQUE (1 solution)
+ 556  S0556          34         691          81          1  UNIQUE (1 solution)
+ 557  S0557          27        2113          87          2  MULTIPLE solutions
+ 558  S0558          26       28109          87          2  MULTIPLE solutions
+ 559  S0559          36         628          40          0  NO solution
+ 560  S0560          31       10152          81          1  UNIQUE (1 solution)
+ 561  S0561          27       55361          81          1  UNIQUE (1 solution)
+ 562  S0562          36         289          81          1  UNIQUE (1 solution)
+ 563  S0563          30        8915          81          1  UNIQUE (1 solution)
+ 564  S0564          29        2545          81          1  UNIQUE (1 solution)
+ 565  S0565          30        5069          81          1  UNIQUE (1 solution)
+ 566  S0566          30       20733          81          1  UNIQUE (1 solution)
+ 567  S0567          27        2168          87          2  MULTIPLE solutions
+ 568  S0568          25       19255          91          2  MULTIPLE solutions
+ 569  S0569          33        2265          41          0  NO solution
+ 570  S0570          35         370          81          1  UNIQUE (1 solution)
+ 571  S0571          29        5780          81          1  UNIQUE (1 solution)
+ 572  S0572          35         506          81          1  UNIQUE (1 solution)
+ 573  S0573          28        2164          81          1  UNIQUE (1 solution)
+ 574  S0574          31        3117          81          1  UNIQUE (1 solution)
+ 575  S0575          28         660          81          1  UNIQUE (1 solution)
+ 576  S0576          30        1668          81          1  UNIQUE (1 solution)
+ 577  S0577          26         339          87          2  MULTIPLE solutions
+ 578  S0578          22         845          85          2  MULTIPLE solutions
+ 579  S0579          31        3968          26          0  NO solution
+ 580  S0580          27       24612          87          1  UNIQUE (1 solution)
+ 581  S0581          34        1056          81          1  UNIQUE (1 solution)
+ 582  S0582          27       74081          81          1  UNIQUE (1 solution)
+ 583  S0583          35         396          81          1  UNIQUE (1 solution)
+ 584  S0584          27        4473         110          1  UNIQUE (1 solution)
+ 585  S0585          33        1420          81          1  UNIQUE (1 solution)
+ 586  S0586          30        6113          81          1  UNIQUE (1 solution)
+ 587  S0587          24         924          87          2  MULTIPLE solutions
+ 588  S0588          26         567          87          2  MULTIPLE solutions
+ 589  S0589          36         521          51          0  NO solution
+ 590  S0590          33        1388          81          1  UNIQUE (1 solution)
+ 591  S0591          26        5736          81          1  UNIQUE (1 solution)
+ 592  S0592          29        9683          81          1  UNIQUE (1 solution)
+ 593  S0593          35         296          81          1  UNIQUE (1 solution)
+ 594  S0594          31        1468          81          1  UNIQUE (1 solution)
+ 595  S0595          29        4778          81          1  UNIQUE (1 solution)
+ 596  S0596          35         691          81          1  UNIQUE (1 solution)
+ 597  S0597          25     4779317          87          2  MULTIPLE solutions
+ 598  S0598          25     1348289          89          2  MULTIPLE solutions
+ 599  S0599          35         643          59          0  NO solution
+ 600  S0600          30           0           0          0  NO solution
+ 601  S0601          35        1671          81          1  UNIQUE (1 solution)
+ 602  S0602          33        1272          81          1  UNIQUE (1 solution)
+ 603  S0603          26       12741          81          1  UNIQUE (1 solution)
+ 604  S0604          35         577          81          1  UNIQUE (1 solution)
+ 605  S0605          34         316          81          1  UNIQUE (1 solution)
+ 606  S0606          28        2428          81          1  UNIQUE (1 solution)
+ 607  S0607          24       61394          85          2  MULTIPLE solutions
+ 608  S0608          26         202         104          2  MULTIPLE solutions
+ 609  S0609          35         451          65          0  NO solution
+ 610  S0610          29       12137          81          1  UNIQUE (1 solution)
+ 611  S0611          29       13322          95          1  UNIQUE (1 solution)
+ 612  S0612          31         426          81          1  UNIQUE (1 solution)
+ 613  S0613          30        5094          81          1  UNIQUE (1 solution)
+ 614  S0614          36         134          81          1  UNIQUE (1 solution)
+ 615  S0615          35         426          81          1  UNIQUE (1 solution)
+ 616  S0616          29        1223          81          1  UNIQUE (1 solution)
+ 617  S0617          22        2957          91          2  MULTIPLE solutions
+ 618  S0618          24        1429          87          2  MULTIPLE solutions
+ 619  S0619          31        4595          33          0  NO solution
+ 620  S0620          32         559          81          1  UNIQUE (1 solution)
+ 621  S0621          35         699          81          1  UNIQUE (1 solution)
+ 622  S0622          36          97          81          1  UNIQUE (1 solution)
+ 623  S0623          30        4838          81          1  UNIQUE (1 solution)
+ 624  S0624          29        3104          81          1  UNIQUE (1 solution)
+ 625  S0625          30         737          81          1  UNIQUE (1 solution)
+ 626  S0626          32         592          81          1  UNIQUE (1 solution)
+ 627  S0627          24         582          88          2  MULTIPLE solutions
+ 628  S0628          23       17735          98          2  MULTIPLE solutions
+ 629  S0629          34         198          52          0  NO solution
+ 630  S0630          35        1068          81          1  UNIQUE (1 solution)
+ 631  S0631          26       21688          81          1  UNIQUE (1 solution)
+ 632  S0632          29        6095          81          1  UNIQUE (1 solution)
+ 633  S0633          35         182          81          1  UNIQUE (1 solution)
+ 634  S0634          36        1836          81          1  UNIQUE (1 solution)
+ 635  S0635          29        6868          81          1  UNIQUE (1 solution)
+ 636  S0636          28         487          81          1  UNIQUE (1 solution)
+ 637  S0637          23         112          87          2  MULTIPLE solutions
+ 638  S0638          26       76469         106          2  MULTIPLE solutions
+ 639  S0639          37         103          54          0  NO solution
+ 640  S0640          27       14211         111          1  UNIQUE (1 solution)
+ 641  S0641          31        3148          81          1  UNIQUE (1 solution)
+ 642  S0642          34        3207          81          1  UNIQUE (1 solution)
+ 643  S0643          26       28530          85          1  UNIQUE (1 solution)
+ 644  S0644          30        2461         110          1  UNIQUE (1 solution)
+ 645  S0645          29        1245          81          1  UNIQUE (1 solution)
+ 646  S0646          32        1462          81          1  UNIQUE (1 solution)
+ 647  S0647          24       76935          85          2  MULTIPLE solutions
+ 648  S0648          26         826          92          2  MULTIPLE solutions
+ 649  S0649          31        2205          22          0  NO solution
+ 650  S0650          34           0           0          0  NO solution
+ 651  S0651          35         219          81          1  UNIQUE (1 solution)
+ 652  S0652          30        4481          81          1  UNIQUE (1 solution)
+ 653  S0653          34       26456          81          1  UNIQUE (1 solution)
+ 654  S0654          30         661          81          1  UNIQUE (1 solution)
+ 655  S0655          28        1645          81          1  UNIQUE (1 solution)
+ 656  S0656          34        1028          81          1  UNIQUE (1 solution)
+ 657  S0657          23         150          87          2  MULTIPLE solutions
+ 658  S0658          23         477          98          2  MULTIPLE solutions
+ 659  S0659          35           0          13          0  NO solution
+ 660  S0660          30       16195          81          1  UNIQUE (1 solution)
+ 661  S0661          29        4344          81          1  UNIQUE (1 solution)
+ 662  S0662          35         755          81          1  UNIQUE (1 solution)
+ 663  S0663          35         620          81          1  UNIQUE (1 solution)
+ 664  S0664          33         333          81          1  UNIQUE (1 solution)
+ 665  S0665          33         263          81          1  UNIQUE (1 solution)
+ 666  S0666          29        9439          81          1  UNIQUE (1 solution)
+ 667  S0667          27        6855          93          2  MULTIPLE solutions
+ 668  S0668          25        2634          97          2  MULTIPLE solutions
+ 669  S0669          37         172          58          0  NO solution
+ 670  S0670          32        5025          81          1  UNIQUE (1 solution)
+ 671  S0671          30       42147          81          1  UNIQUE (1 solution)
+ 672  S0672          34         251          81          1  UNIQUE (1 solution)
+ 673  S0673          34        1786          81          1  UNIQUE (1 solution)
+ 674  S0674          29       22161          81          1  UNIQUE (1 solution)
+ 675  S0675          31         752          81          1  UNIQUE (1 solution)
+ 676  S0676          30        4077          81          1  UNIQUE (1 solution)
+ 677  S0677          24         710          85          2  MULTIPLE solutions
+ 678  S0678          22      155985          94          2  MULTIPLE solutions
+ 679  S0679          31        1454          18          0  NO solution
+ 680  S0680          26       24455          81          1  UNIQUE (1 solution)
+ 681  S0681          36         213          81          1  UNIQUE (1 solution)
+ 682  S0682          32        3729          81          1  UNIQUE (1 solution)
+ 683  S0683          32        1336          81          1  UNIQUE (1 solution)
+ 684  S0684          27      122847          81          1  UNIQUE (1 solution)
+ 685  S0685          27       17470          81          1  UNIQUE (1 solution)
+ 686  S0686          35         226          81          1  UNIQUE (1 solution)
+ 687  S0687          25        1603         101          2  MULTIPLE solutions
+ 688  S0688          26        1069          87          2  MULTIPLE solutions
+ 689  S0689          36        1289          44          0  NO solution
+ 690  S0690          36         455          81          1  UNIQUE (1 solution)
+ 691  S0691          30        2665          81          1  UNIQUE (1 solution)
+ 692  S0692          29        3178          81          1  UNIQUE (1 solution)
+ 693  S0693          34        1232          81          1  UNIQUE (1 solution)
+ 694  S0694          36         957          81          1  UNIQUE (1 solution)
+ 695  S0695          26       86041         169          1  UNIQUE (1 solution)
+ 696  S0696          35        1686          81          1  UNIQUE (1 solution)
+ 697  S0697          27         753          89          2  MULTIPLE solutions
+ 698  S0698          25         177          91          2  MULTIPLE solutions
+ 699  S0699          34         928          47          0  NO solution
+ 700  S0700          31           0           0          0  NO solution
+ 701  S0701          35         682          81          1  UNIQUE (1 solution)
+ 702  S0702          27        7149          81          1  UNIQUE (1 solution)
+ 703  S0703          30        2202          81          1  UNIQUE (1 solution)
+ 704  S0704          28       18509         103          1  UNIQUE (1 solution)
+ 705  S0705          35         627          81          1  UNIQUE (1 solution)
+ 706  S0706          27      167966          81          1  UNIQUE (1 solution)
+ 707  S0707          24      135026          94          2  MULTIPLE solutions
+ 708  S0708          25         366          85          2  MULTIPLE solutions
+ 709  S0709          33        1315          48          0  NO solution
+ 710  S0710          28        5116          81          1  UNIQUE (1 solution)
+ 711  S0711          30       41084          81          1  UNIQUE (1 solution)
+ 712  S0712          33         945          81          1  UNIQUE (1 solution)
+ 713  S0713          31        9292          81          1  UNIQUE (1 solution)
+ 714  S0714          27       11865          81          1  UNIQUE (1 solution)
+ 715  S0715          35         352          81          1  UNIQUE (1 solution)
+ 716  S0716          33         354          81          1  UNIQUE (1 solution)
+ 717  S0717          24         818          87          2  MULTIPLE solutions
+ 718  S0718          27         310         100          2  MULTIPLE solutions
+ 719  S0719          35         104          55          0  NO solution
+ 720  S0720          30        4683          81          1  UNIQUE (1 solution)
+ 721  S0721          29        5186          81          1  UNIQUE (1 solution)
+ 722  S0722          30       21633          81          1  UNIQUE (1 solution)
+ 723  S0723          35        1172          81          1  UNIQUE (1 solution)
+ 724  S0724          33        1638          81          1  UNIQUE (1 solution)
+ 725  S0725          34        2919          81          1  UNIQUE (1 solution)
+ 726  S0726          33         999          81          1  UNIQUE (1 solution)
+ 727  S0727          22         164          98          2  MULTIPLE solutions
+ 728  S0728          22         839          85          2  MULTIPLE solutions
+ 729  S0729          37         231          13          0  NO solution
+ 730  S0730          33         822          81          1  UNIQUE (1 solution)
+ 731  S0731          30        1435          81          1  UNIQUE (1 solution)
+ 732  S0732          34         459          81          1  UNIQUE (1 solution)
+ 733  S0733          36         100          81          1  UNIQUE (1 solution)
+ 734  S0734          31        3258          81          1  UNIQUE (1 solution)
+ 735  S0735          27       52825          81          1  UNIQUE (1 solution)
+ 736  S0736          27        7167          81          1  UNIQUE (1 solution)
+ 737  S0737          23       20842         105          2  MULTIPLE solutions
+ 738  S0738          22        3846          92          2  MULTIPLE solutions
+ 739  S0739          36         153          22          0  NO solution
+ 740  S0740          31        1350          81          1  UNIQUE (1 solution)
+ 741  S0741          31        1219          81          1  UNIQUE (1 solution)
+ 742  S0742          29       14931          81          1  UNIQUE (1 solution)
+ 743  S0743          29        9536          81          1  UNIQUE (1 solution)
+ 744  S0744          26       60332          81          1  UNIQUE (1 solution)
+ 745  S0745          32         482          81          1  UNIQUE (1 solution)
+ 746  S0746          35         568          81          1  UNIQUE (1 solution)
+ 747  S0747          22        2384          90          2  MULTIPLE solutions
+ 748  S0748          27        1693          91          2  MULTIPLE solutions
+ 749  S0749          32       10273          52          0  NO solution
+ 750  S0750          37           0           0          0  NO solution
+ 751  S0751          34        1097          81          1  UNIQUE (1 solution)
+ 752  S0752          32         973          81          1  UNIQUE (1 solution)
+ 753  S0753          34         595          81          1  UNIQUE (1 solution)
+ 754  S0754          32         250          81          1  UNIQUE (1 solution)
+ 755  S0755          33        2617          81          1  UNIQUE (1 solution)
+ 756  S0756          36         892          81          1  UNIQUE (1 solution)
+ 757  S0757          24        2677          88          2  MULTIPLE solutions
+ 758  S0758          24         144          85          2  MULTIPLE solutions
+ 759  S0759          31        3042          51          0  NO solution
+ 760  S0760          28        7160          84          1  UNIQUE (1 solution)
+ 761  S0761          32        1465          81          1  UNIQUE (1 solution)
+ 762  S0762          31         571          81          1  UNIQUE (1 solution)
+ 763  S0763          28       12122          81          1  UNIQUE (1 solution)
+ 764  S0764          28        2124          81          1  UNIQUE (1 solution)
+ 765  S0765          32        1122          81          1  UNIQUE (1 solution)
+ 766  S0766          29        5331          81          1  UNIQUE (1 solution)
+ 767  S0767          25        1129          88          2  MULTIPLE solutions
+ 768  S0768          27        4682          88          2  MULTIPLE solutions
+ 769  S0769          34         124          22          0  NO solution
+ 770  S0770          32        3775         102          1  UNIQUE (1 solution)
+ 771  S0771          27        1863          81          1  UNIQUE (1 solution)
+ 772  S0772          36         411          81          1  UNIQUE (1 solution)
+ 773  S0773          36         355          81          1  UNIQUE (1 solution)
+ 774  S0774          36         339          81          1  UNIQUE (1 solution)
+ 775  S0775          35        3704          81          1  UNIQUE (1 solution)
+ 776  S0776          34         544          81          1  UNIQUE (1 solution)
+ 777  S0777          26         612          85          2  MULTIPLE solutions
+ 778  S0778          23        2366         109          2  MULTIPLE solutions
+ 779  S0779          31        1397          24          0  NO solution
+ 780  S0780          34         102          81          1  UNIQUE (1 solution)
+ 781  S0781          36         181          81          1  UNIQUE (1 solution)
+ 782  S0782          27       16329          81          1  UNIQUE (1 solution)
+ 783  S0783          27       55070          82          1  UNIQUE (1 solution)
+ 784  S0784          32         847          81          1  UNIQUE (1 solution)
+ 785  S0785          36         502          81          1  UNIQUE (1 solution)
+ 786  S0786          33        2066          81          1  UNIQUE (1 solution)
+ 787  S0787          22         898         102          2  MULTIPLE solutions
+ 788  S0788          25         560          85          2  MULTIPLE solutions
+ 789  S0789          37          65          15          0  NO solution
+ 790  S0790          36        2241          81          1  UNIQUE (1 solution)
+ 791  S0791          29         894          81          1  UNIQUE (1 solution)
+ 792  S0792          33        1424          81          1  UNIQUE (1 solution)
+ 793  S0793          34         503          81          1  UNIQUE (1 solution)
+ 794  S0794          30         923          81          1  UNIQUE (1 solution)
+ 795  S0795          28       40182          81          1  UNIQUE (1 solution)
+ 796  S0796          31        3249          81          1  UNIQUE (1 solution)
+ 797  S0797          25        6808          99          2  MULTIPLE solutions
+ 798  S0798          27        1831          91          2  MULTIPLE solutions
+ 799  S0799          35         111          40          0  NO solution
+ 800  S0800          32           0           0          0  NO solution
+ 801  S0801          26       79696          81          1  UNIQUE (1 solution)
+ 802  S0802          33        1811          81          1  UNIQUE (1 solution)
+ 803  S0803          34         328          81          1  UNIQUE (1 solution)
+ 804  S0804          33        1060          81          1  UNIQUE (1 solution)
+ 805  S0805          29        3013          89          1  UNIQUE (1 solution)
+ 806  S0806          36         253          81          1  UNIQUE (1 solution)
+ 807  S0807          25         797         103          2  MULTIPLE solutions
+ 808  S0808          25         996          87          2  MULTIPLE solutions
+ 809  S0809          32         980          32          0  NO solution
+ 810  S0810          29        3097          81          1  UNIQUE (1 solution)
+ 811  S0811          32        1979          81          1  UNIQUE (1 solution)
+ 812  S0812          30         820          81          1  UNIQUE (1 solution)
+ 813  S0813          29       73947          81          1  UNIQUE (1 solution)
+ 814  S0814          36         380          81          1  UNIQUE (1 solution)
+ 815  S0815          27       25951          81          1  UNIQUE (1 solution)
+ 816  S0816          31        6333          81          1  UNIQUE (1 solution)
+ 817  S0817          26         272          92          2  MULTIPLE solutions
+ 818  S0818          22     6190389          92          2  MULTIPLE solutions
+ 819  S0819          37         427          41          0  NO solution
+ 820  S0820          32        5566          81          1  UNIQUE (1 solution)
+ 821  S0821          34        4328          81          1  UNIQUE (1 solution)
+ 822  S0822          30        2455          81          1  UNIQUE (1 solution)
+ 823  S0823          33         692          81          1  UNIQUE (1 solution)
+ 824  S0824          34         933         101          1  UNIQUE (1 solution)
+ 825  S0825          33        4666          81          1  UNIQUE (1 solution)
+ 826  S0826          36         667          81          1  UNIQUE (1 solution)
+ 827  S0827          27        4782          85          2  MULTIPLE solutions
+ 828  S0828          26        6982          85          2  MULTIPLE solutions
+ 829  S0829          36        1979          33          0  NO solution
+ 830  S0830          36        1034          81          1  UNIQUE (1 solution)
+ 831  S0831          29       15174          81          1  UNIQUE (1 solution)
+ 832  S0832          30        7920          81          1  UNIQUE (1 solution)
+ 833  S0833          29       15652          81          1  UNIQUE (1 solution)
+ 834  S0834          30       23901          81          1  UNIQUE (1 solution)
+ 835  S0835          28       17589          81          1  UNIQUE (1 solution)
+ 836  S0836          27       74635          84          1  UNIQUE (1 solution)
+ 837  S0837          25         289          85          2  MULTIPLE solutions
+ 838  S0838          23        2752          85          2  MULTIPLE solutions
+ 839  S0839          31         281          14          0  NO solution
+ 840  S0840          27        5022          81          1  UNIQUE (1 solution)
+ 841  S0841          36         255          81          1  UNIQUE (1 solution)
+ 842  S0842          31        5523          81          1  UNIQUE (1 solution)
+ 843  S0843          33        1127          81          1  UNIQUE (1 solution)
+ 844  S0844          26       86490         135          1  UNIQUE (1 solution)
+ 845  S0845          34         354          81          1  UNIQUE (1 solution)
+ 846  S0846          27       58580          81          1  UNIQUE (1 solution)
+ 847  S0847          23        3242         108          2  MULTIPLE solutions
+ 848  S0848          24       25933          87          2  MULTIPLE solutions
+ 849  S0849          36         906          46          0  NO solution
+ 850  S0850          36           0           0          0  NO solution
+ 851  S0851          27       29715          81          1  UNIQUE (1 solution)
+ 852  S0852          27       47350          81          1  UNIQUE (1 solution)
+ 853  S0853          27       23918          81          1  UNIQUE (1 solution)
+ 854  S0854          29        4998          81          1  UNIQUE (1 solution)
+ 855  S0855          28       14001          81          1  UNIQUE (1 solution)
+ 856  S0856          29        2169          81          1  UNIQUE (1 solution)
+ 857  S0857          27        1413         103          2  MULTIPLE solutions
+ 858  S0858          24        3962          89          2  MULTIPLE solutions
+ 859  S0859          35          18          41          0  NO solution
+ 860  S0860          34        1820          81          1  UNIQUE (1 solution)
+ 861  S0861          29       23510          93          1  UNIQUE (1 solution)
+ 862  S0862          29       12105          90          1  UNIQUE (1 solution)
+ 863  S0863          35          64          81          1  UNIQUE (1 solution)
+ 864  S0864          27        2018          81          1  UNIQUE (1 solution)
+ 865  S0865          27       13673          81          1  UNIQUE (1 solution)
+ 866  S0866          26       57232          81          1  UNIQUE (1 solution)
+ 867  S0867          26         425          87          2  MULTIPLE solutions
+ 868  S0868          27         845          87          2  MULTIPLE solutions
+ 869  S0869          33        4699          26          0  NO solution
+ 870  S0870          31        2493          81          1  UNIQUE (1 solution)
+ 871  S0871          33        6257          81          1  UNIQUE (1 solution)
+ 872  S0872          36         124          81          1  UNIQUE (1 solution)
+ 873  S0873          30        6806          81          1  UNIQUE (1 solution)
+ 874  S0874          29       36268          81          1  UNIQUE (1 solution)
+ 875  S0875          32         775          94          1  UNIQUE (1 solution)
+ 876  S0876          27      105140          81          1  UNIQUE (1 solution)
+ 877  S0877          26       92077          87          2  MULTIPLE solutions
+ 878  S0878          22         826          87          2  MULTIPLE solutions
+ 879  S0879          35           6          34          0  NO solution
+ 880  S0880          30        2777          81          1  UNIQUE (1 solution)
+ 881  S0881          36         293          81          1  UNIQUE (1 solution)
+ 882  S0882          28        1146          81          1  UNIQUE (1 solution)
+ 883  S0883          29        1778          81          1  UNIQUE (1 solution)
+ 884  S0884          28       12109          81          1  UNIQUE (1 solution)
+ 885  S0885          29        3419          81          1  UNIQUE (1 solution)
+ 886  S0886          28        1510          81          1  UNIQUE (1 solution)
+ 887  S0887          23       12277          94          2  MULTIPLE solutions
+ 888  S0888          26         313          92          2  MULTIPLE solutions
+ 889  S0889          34         277          25          0  NO solution
+ 890  S0890          33        1295          81          1  UNIQUE (1 solution)
+ 891  S0891          36         360          81          1  UNIQUE (1 solution)
+ 892  S0892          26       61775         134          1  UNIQUE (1 solution)
+ 893  S0893          35        4671          81          1  UNIQUE (1 solution)
+ 894  S0894          32        4530          81          1  UNIQUE (1 solution)
+ 895  S0895          31        3007          81          1  UNIQUE (1 solution)
+ 896  S0896          27        1316          81          1  UNIQUE (1 solution)
+ 897  S0897          27        2194          88          2  MULTIPLE solutions
+ 898  S0898          23         921          87          2  MULTIPLE solutions
+ 899  S0899          36         240          53          0  NO solution
+ 900  S0900          32           0           0          0  NO solution
+ 901  S0901          26       14678         104          1  UNIQUE (1 solution)
+ 902  S0902          36        1799          81          1  UNIQUE (1 solution)
+ 903  S0903          29        6482          86          1  UNIQUE (1 solution)
+ 904  S0904          34        7452          81          1  UNIQUE (1 solution)
+ 905  S0905          34         624          81          1  UNIQUE (1 solution)
+ 906  S0906          34        1020          81          1  UNIQUE (1 solution)
+ 907  S0907          24         924          90          2  MULTIPLE solutions
+ 908  S0908          25       65969          99          2  MULTIPLE solutions
+ 909  S0909          31          35          23          0  NO solution
+ 910  S0910          29        2644          81          1  UNIQUE (1 solution)
+ 911  S0911          28       23689          81          1  UNIQUE (1 solution)
+ 912  S0912          36        4717          81          1  UNIQUE (1 solution)
+ 913  S0913          27       45114          81          1  UNIQUE (1 solution)
+ 914  S0914          28        7400          81          1  UNIQUE (1 solution)
+ 915  S0915          32       24006          81          1  UNIQUE (1 solution)
+ 916  S0916          26       12268          81          1  UNIQUE (1 solution)
+ 917  S0917          26         120          85          2  MULTIPLE solutions
+ 918  S0918          27         623          99          2  MULTIPLE solutions
+ 919  S0919          34         381          38          0  NO solution
+ 920  S0920          33         683          81          1  UNIQUE (1 solution)
+ 921  S0921          31         658          81          1  UNIQUE (1 solution)
+ 922  S0922          26       64294         114          1  UNIQUE (1 solution)
+ 923  S0923          27       16452          97          1  UNIQUE (1 solution)
+ 924  S0924          27       24550          81          1  UNIQUE (1 solution)
+ 925  S0925          29        3351          81          1  UNIQUE (1 solution)
+ 926  S0926          33       13490          81          1  UNIQUE (1 solution)
+ 927  S0927          23      127788          85          2  MULTIPLE solutions
+ 928  S0928          23         684          94          2  MULTIPLE solutions
+ 929  S0929          34           6          14          0  NO solution
+ 930  S0930          33         632          81          1  UNIQUE (1 solution)
+ 931  S0931          28       17248          81          1  UNIQUE (1 solution)
+ 932  S0932          31         379          81          1  UNIQUE (1 solution)
+ 933  S0933          29        8369          81          1  UNIQUE (1 solution)
+ 934  S0934          30         650          81          1  UNIQUE (1 solution)
+ 935  S0935          29        3269          81          1  UNIQUE (1 solution)
+ 936  S0936          35         490          81          1  UNIQUE (1 solution)
+ 937  S0937          24        1673          89          2  MULTIPLE solutions
+ 938  S0938          27        1040          85          2  MULTIPLE solutions
+ 939  S0939          32        1078          30          0  NO solution
+ 940  S0940          30        5534          81          1  UNIQUE (1 solution)
+ 941  S0941          30         587          81          1  UNIQUE (1 solution)
+ 942  S0942          33        1045          92          1  UNIQUE (1 solution)
+ 943  S0943          28       38701          81          1  UNIQUE (1 solution)
+ 944  S0944          31         430          81          1  UNIQUE (1 solution)
+ 945  S0945          27       96274          81          1  UNIQUE (1 solution)
+ 946  S0946          28        7512          81          1  UNIQUE (1 solution)
+ 947  S0947          27      773222         184          2  MULTIPLE solutions
+ 948  S0948          26        1808          90          2  MULTIPLE solutions
+ 949  S0949          35        1095          53          0  NO solution
+ 950  S0950          36           0           0          0  NO solution
+ 951  S0951          36        9511          81          1  UNIQUE (1 solution)
+ 952  S0952          29        2785          81          1  UNIQUE (1 solution)
+ 953  S0953          34         484          81          1  UNIQUE (1 solution)
+ 954  S0954          33        8340          81          1  UNIQUE (1 solution)
+ 955  S0955          35         584          81          1  UNIQUE (1 solution)
+ 956  S0956          33        1290          81          1  UNIQUE (1 solution)
+ 957  S0957          27         233          88          2  MULTIPLE solutions
+ 958  S0958          26         373          87          2  MULTIPLE solutions
+ 959  S0959          31       10848          60          0  NO solution
+ 960  S0960          33        1345          81          1  UNIQUE (1 solution)
+ 961  S0961          32         768          81          1  UNIQUE (1 solution)
+ 962  S0962          35         270          81          1  UNIQUE (1 solution)
+ 963  S0963          34        4216          81          1  UNIQUE (1 solution)
+ 964  S0964          26       12768          81          1  UNIQUE (1 solution)
+ 965  S0965          33         269          81          1  UNIQUE (1 solution)
+ 966  S0966          29      388299          81          1  UNIQUE (1 solution)
+ 967  S0967          26         427          85          2  MULTIPLE solutions
+ 968  S0968          25       17138          85          2  MULTIPLE solutions
+ 969  S0969          32         915          58          0  NO solution
+ 970  S0970          31        4601          81          1  UNIQUE (1 solution)
+ 971  S0971          33         856          81          1  UNIQUE (1 solution)
+ 972  S0972          26        4658          81          1  UNIQUE (1 solution)
+ 973  S0973          35         352          81          1  UNIQUE (1 solution)
+ 974  S0974          33        1638          93          1  UNIQUE (1 solution)
+ 975  S0975          27        3408         103          1  UNIQUE (1 solution)
+ 976  S0976          28        3497          81          1  UNIQUE (1 solution)
+ 977  S0977          24        3221         101          2  MULTIPLE solutions
+ 978  S0978          25       99327          85          2  MULTIPLE solutions
+ 979  S0979          34         934          38          0  NO solution
+ 980  S0980          28        1202          81          1  UNIQUE (1 solution)
+ 981  S0981          28       13203          81          1  UNIQUE (1 solution)
+ 982  S0982          31         490          81          1  UNIQUE (1 solution)
+ 983  S0983          34        4157          81          1  UNIQUE (1 solution)
+ 984  S0984          35         936          81          1  UNIQUE (1 solution)
+ 985  S0985          34         357          81          1  UNIQUE (1 solution)
+ 986  S0986          35         835          81          1  UNIQUE (1 solution)
+ 987  S0987          27        2444          93          2  MULTIPLE solutions
+ 988  S0988          25        2877          85          2  MULTIPLE solutions
+ 989  S0989          33        3579          44          0  NO solution
+ 990  S0990          35         138          81          1  UNIQUE (1 solution)
+ 991  S0991          33        2298          81          1  UNIQUE (1 solution)
+ 992  S0992          27       16317          81          1  UNIQUE (1 solution)
+ 993  S0993          35         355          81          1  UNIQUE (1 solution)
+ 994  S0994          34       13418          81          1  UNIQUE (1 solution)
+ 995  S0995          30        6526          81          1  UNIQUE (1 solution)
+ 996  S0996          29       45766          81          1  UNIQUE (1 solution)
+ 997  S0997          25       72945         108          2  MULTIPLE solutions
+ 998  S0998          22       41601         109          2  MULTIPLE solutions
+ 999  S0999          33         217          43          0  NO solution
+1000  S1000          36           0           0          0  NO solution
+
+Total steps: backtracking=40163824 dlx=79666
+Total time ms: backtracking=3644.00 dlx=138.00
+Unique=680 Multiple=200 None=120 Agree=1000/1000
